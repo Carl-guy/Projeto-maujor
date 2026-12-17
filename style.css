@@ -1,0 +1,232 @@
+@charset "utf-8";
+
+body{
+    background: #ccc url(imagens/bg-body.png) repeat-x 0 0;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    font: 12px/ 1.4 Verdana, Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+body#delta #auxiliar dd a#modelo-delta,
+body#dyna #auxiliar dd a#modelo-dyna,
+body#ragon-wz #auxiliar dd a#modelo-ragon-wz,
+body#ragon-ty #auxiliar dd a#modelo-ragon-ty,
+body#tork-gu #auxiliar dd a#modelo-tork-gu,
+body#tork-ja #auxiliar dd a#modelo-tork-ja,
+body#combo-alfa #auxiliar dd a#modelo-combo-alfa,
+body#combo-beta #auxiliar dd a#modelo-combo-beta
+{
+    background: #fff url(imagens/bullet.svg) 15px no-repeat;
+    color: #f60;
+    cursor: default;
+}
+
+body#index ul#nav li a#in, body#quemsomos ul#nav li a#qs,body.produtos ul#nav li #pr, body#produtos ul#nav li #pr, body#contato ul#nav li #co, body#sucesso ul#nav li #co{
+
+    background: #f63 url(imagens/bg-over.png) repeat-x 0 0;
+}
+
+main{
+    width: 980px;
+    margin: 0 auto;
+    text-align: left;
+    background-color: #fff;
+}
+
+#topo{
+    position: relative;
+
+    width: 980px;
+    height: 100px;
+    background:  url(imagens/bg-topo.png) ;
+
+}
+ 
+#topo h1{
+    position: absolute;
+    left: 50px;
+    top: 15px;
+    font-size: 28px;
+    
+    margin: 0;
+
+
+}
+
+#topo h1 span{
+    color: #fff;
+}
+
+p.pular{
+    margin: 0;
+    text-indent: -10000px;
+}
+/* 
+p.pular a{
+    display: block;
+    text-align: right;
+    padding-right: 10px;
+    color: #fff;
+}
+
+p.pular a:hover{
+    background: #fff;
+    color: #333;
+} */
+
+ul#nav{
+
+    position: absolute;
+    left: 50px;
+    top: 75px;
+
+    margin: 0;
+    padding: 0;
+
+}
+
+#nav{
+    margin: 0;
+    padding: 0;
+}
+
+ul#nav li{
+    display: inline;
+    margin-right: 5px;
+    list-style-type: none;
+}
+
+ul#nav li a{
+    color: #fff;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+
+    padding: 3px 15px 7px 15px;
+    margin-right: 25px;
+}
+
+ul#nav li a:hover{
+    background: #f63 url(imagens/bg-over.png) repeat-x 0 0;
+}
+
+#busca{
+    position: absolute;
+    right: 20px;
+    top: 75px;
+    margin: 0;
+    padding: 0;
+
+    color: #fff;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+#busca label input{
+    background: #fcc;
+    border: none;
+}
+
+#busca input#submit{
+    background-color: #c30;
+    border: 2px outset #f60;
+    color:#fff;
+    font-size: 11px;
+
+}
+
+#principal{
+
+    width: 500px;
+    margin: 20px 80px 50px 50px;
+    float: left;
+    display: inline;
+}
+
+#principal p{
+
+    margin-top: 10px;
+}
+
+#principal a, #principal a:visited{
+color: #f60;
+
+}
+#principal a:hover{
+    color: #fc6;
+    text-decoration: none;
+}
+
+#auxiliar ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#principal dd{
+    margin: 0;
+}
+
+#auxiliar li img{
+    display: block;
+}
+
+#principal dt, #auxiliar li{
+    color: #f60;
+    font-weight: bold;
+}
+
+#principal dt{
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+#auxiliar img{
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 35px;
+}
+
+#auxiliar{
+
+    width: 350px;
+    float: right;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+#auxiliar img{
+    width: 320px;
+    height: 250px;
+
+}
+
+footer{
+
+    height: 20px;
+    clear: both;
+    background: #fc6 ;
+}
+
+footer p span{
+
+    color: #f60;
+    font-weight: bold;
+}
+
+footer p{
+
+    margin-left: 50px;
+    font-size: 11px;
+    line-height: 2;
+}
+
+h2{
+
+    font-size: 26px;
+    color: #0056a6;
+    margin: 30px 0 10px 0;
+}
